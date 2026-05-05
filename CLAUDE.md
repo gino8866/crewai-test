@@ -45,3 +45,7 @@ LLM(
 - `crewai_claude_code.py` uses `BaseTool` + Pydantic `args_schema` to wrap `claude --print` as a CrewAI tool. The `env.pop("CLAUDECODE", None)` is required to bypass Claude Code's nested-session detection.
 - The `LLM` variable in `crewai_custom_prompt.py` shadows the `LLM` class name — be aware of this when modifying that file.
 - All scripts are standalone entry points (no shared modules or package structure).
+
+## Coding Rules
+
+- **所有注释和文档字符串必须使用中文** — pre-commit hook 会自动检查。行内注释（`#`）和文档字符串（docstring）均需包含中文字符。

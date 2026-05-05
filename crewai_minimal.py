@@ -23,10 +23,10 @@ llm = LLM(
 
 
 def main():
-    """Run the CrewAI demo with researcher and writer agents."""
+    """运行 CrewAI 演示：研究员和作家智能体协作完成任务"""
     topic = "人工智能最新发展"
 
-    # Agent 1: 研究员
+    # Agent 1: 研究员 - 负责分析 AI 趋势
     researcher = Agent(
         role="Researcher",
         goal="Research and summarize AI trends",
